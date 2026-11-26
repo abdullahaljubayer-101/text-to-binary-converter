@@ -1,4 +1,4 @@
-# 🔢 String to Binary (and Vice Versa)
+# 🔢 Text to Binary Converter
 
 ![Java](https://img.shields.io/badge/Language-Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
 ![Type](https://img.shields.io/badge/Type-CLI-lightgrey?style=flat-square)
